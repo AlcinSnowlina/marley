@@ -18,7 +18,7 @@ add_to_apps_screen = [
 		"has_permission": "erpnext.check_app_permission",
 	}
 ]
-
+setup_wizard_complete = "healthcare.demo_setup.setup_demo"
 # Includes in <head>
 # ------------------
 # include js, css files in header of desk.html
@@ -78,7 +78,7 @@ jinja = {
 # ------------
 
 before_install = "healthcare.install.before_install"
-after_install = "healthcare.setup.setup_healthcare"
+after_install = "healthcare.install.after_install"
 
 # Uninstallation
 # ------------

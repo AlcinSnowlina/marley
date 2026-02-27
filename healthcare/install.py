@@ -22,3 +22,7 @@ def before_install():
 	)
 
 	raise SystemExit(1)
+
+def after_install():
+    from healthcare.setup import setup_healthcare
+    setup_healthcare()
